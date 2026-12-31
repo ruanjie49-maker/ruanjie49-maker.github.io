@@ -362,7 +362,6 @@ const T={snap:2.16,count:3.45,zero:13.45,year:14.65,name:17.65,heart:20.35,
 // 配乐直接跟随分镜时钟。两首都在“准备好了”的触摸事件里解锁播放。
 const songs=[$('#beforeHeart'),$('#afterHeart')],songTitles=['开场配乐','心形配乐'];
 songs[0].src='gentleman.mp3';
-songs[0].src=BGM;
 const fileButtons=Array.from(document.querySelectorAll('[data-track]'));
 const gains=[],localURLs=[],soundButton=$('#sound');
 let audio,noiseBuffer,enabled=false,soundChosen=false,selectedTrack=0,noticeTimer,runID=0;
